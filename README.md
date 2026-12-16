@@ -225,7 +225,7 @@ python src/sql_analysis.py
 B.E. Computer Science and Engineering | Aspiring Data Analyst
 
 - GitHub: [Priyaponraj](https://github.com/Priyaponraj)
-- LinkedIn: [Priya Darshini](https://www.linkedin.com/in/darshiniponraj15/)
+- LinkedIn: [Priya Darshini](https://www.linkedin.com/in/priyadarshiniponraj15/)
 
 ---
 
